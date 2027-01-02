@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:37:45Z
+  collectedAt: 2027-01-02T07:09:05Z
 timeline:
   created: 
   lastCommit: 
@@ -24,31 +24,31 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 2
     openPR: 29
     closedIssue: 0
-    openIssue: 13
+    openIssue: 11
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 4
-    openPR: 38
+    openPR: 36
     closedIssue: 0
-    openIssue: 18
+    openIssue: 16
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 15
-    openPR: 52
+    openPR: 51
     closedIssue: 0
     openIssue: 21
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 28
     openPR: 69
@@ -56,7 +56,7 @@ recent:
     openIssue: 36
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 84
     openPR: 98
@@ -64,7 +64,7 @@ recent:
     openIssue: 54
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 257
     openPR: 127
@@ -83,7 +83,7 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `aquasecurity` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/aquasecurity/trivy-operator
-collectedAt: 2027-01-01T07:37:50Z
+collectedAt: 2027-01-02T07:09:10Z
 loc:
   Go:
     code: 38346
